@@ -9,6 +9,16 @@ SPDX-License-Identifier: MIT OR Apache-2.0
 
 # CXX-Qt
 
+> **This is HikariSub's fork of [KDAB/cxx-qt](https://github.com/KDAB/cxx-qt).**
+> HikariSub uses it as a cargo git dependency pinned by `rev`, until an upstream release carries the fix for
+> [cxx-qt #1508](https://github.com/KDAB/cxx-qt/issues/1508) (qmlcachegen ran before qmltyperegistrar).
+> Base: upstream `main` at [`2e0365c0a`](https://github.com/KDAB/cxx-qt/commit/2e0365c0a18e216b408c484d7a8d80360ddce839)
+> (2026-11-17, [#1509](https://github.com/KDAB/cxx-qt/pull/1509)).
+> The licences are upstream's and are unchanged. HikariSub's decision record is
+> [ADR 0038](https://github.com/altqx/hikari/blob/main/docs/adr/0038-new-and-reworked-code-is-rust.md).
+>
+> Patches: none.
+
 [![Github](https://img.shields.io/badge/github-kdab%2Fcxx--qt-informational?logo=github)](https://github.com/kdab/cxx-qt)
 [![Book status](https://img.shields.io/github/actions/workflow/status/kdab/cxx-qt/book.yml?label=book&logo=mdbook)](https://kdab.github.io/cxx-qt/book)
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/kdab/cxx-qt/github-cxx-qt-tests.yml)
